@@ -50,7 +50,7 @@ fun main() {
         }
     }
 
-    val classCounter = Counter(5)
+    val classCounter = Counter(7)
 
     println(classCounter.next()) // 6
     println(classCounter.next()) // 7
